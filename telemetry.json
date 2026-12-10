@@ -1,7 +1,7 @@
 {
   "schema": "apex-telemetry/1",
-  "generatedAtISO": "2026-12-09T23:02:11.040654-05:00",
-  "generatedAtLabel": "Dec 9, 2026, 23:02 EST",
+  "generatedAtISO": "2026-12-09T23:12:10.217797-05:00",
+  "generatedAtLabel": "Dec 9, 2026, 23:12 EST",
   "thread": {
     "tokens": 187333,
     "ceilingPct": 68.9,
@@ -11,11 +11,11 @@
     "ledgerRowDate": "Dec 7, 1900"
   },
   "factory": {
-    "rpm": 58,
+    "rpm": 33,
     "red": 0,
     "openPRs": 1,
-    "sampleAtISO": "2026-12-10T03:59:25Z",
-    "sampleLabel": "Dec 9, 22:59 EST"
+    "sampleAtISO": "2026-12-10T04:07:43Z",
+    "sampleLabel": "Dec 9, 23:07 EST"
   },
   "sourceNotes": []
 }
