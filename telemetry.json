@@ -1,14 +1,14 @@
 {
   "schema": "apex-telemetry/1",
-  "generatedAtISO": "2026-12-31T13:12:29.890057-05:00",
-  "generatedAtLabel": "Dec 31, 2026, 13:12 EST",
+  "generatedAtISO": "2026-12-31T13:42:30.817273-05:00",
+  "generatedAtLabel": "Dec 31, 2026, 13:42 EST",
   "thread": {
-    "tokens": 187333,
-    "ceilingPct": 68.9,
-    "windowPct": 53.5,
+    "tokens": 175532,
+    "ceilingPct": 64.5,
+    "windowPct": 50.2,
     "ceilingTokens": 272000,
     "windowTokens": 350000,
-    "ledgerRowDate": "Dec 7, 1900"
+    "ledgerRowDate": "Dec 31, 2026"
   },
   "factory": {
     "rpm": 19,
